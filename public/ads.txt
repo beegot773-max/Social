@@ -1,0 +1,3 @@
+# Meridian Press — Authorized Digital Sellers (ads.txt)
+# Replace the placeholder line below with the exact ads.txt entries provided in your Adsterra Publisher Dashboard:
+# adsterra.com, PUBLISHER_ACCOUNT_ID, DIRECT
